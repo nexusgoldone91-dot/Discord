@@ -1,5 +1,7 @@
 {
-  "checked_at": "2026-12-12T12:15:32Z",
-  "ok": true,
-  "issues": []
+  "checked_at": "2026-12-13T12:15:32Z",
+  "ok": false,
+  "issues": [
+    "[Cron di sessione Claude] Sono passati 6.0 giorni dall'ultima creazione, vanno ricreati (si aggiorna last_created quando William ricrea i cron)"
+  ]
 }
