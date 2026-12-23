@@ -1,5 +1,7 @@
 {
-  "checked_at": "2026-12-22T12:15:40Z",
-  "ok": true,
-  "issues": []
+  "checked_at": "2026-12-23T12:16:00Z",
+  "ok": false,
+  "issues": [
+    "[Brevo] Impossibile leggere le campagne: The read operation timed out"
+  ]
 }
